@@ -21,8 +21,10 @@ keystore.properties
 *.keystore
 *.p12
 
-# VibeLab local transient state
+# VibeLab local transient state & publishing assets
 .vibelab/
+/.pico-env.json
+/assets/
 
 # OS files
 .DS_Store

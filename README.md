@@ -18,7 +18,7 @@
 
 ## 使用步骤（ADB 授权，最简单）
 
-1. 前往 [Releases](https://github.com/Sggg5/CalcVault-PICO/releases) 下载最新 APK 并安装到 PICO 头显（或从源码构建）。
+1. 前往 [Releases](https://github.com/Sggg5/yinsijisuanqi/releases) 下载最新 APK 并安装到 PICO 头显（或从源码构建）。
 2. 电脑连接头显后，运行仓库里的脚本启动 Shizuku 服务：
    ```powershell
    .\scripts\start-shizuku.ps1
